@@ -1,0 +1,20 @@
+# Double Sand Pour
+
+> Double Sand Pour is a free logic puzzle for Android with ads (coming soon to Google Play). Every packet pours two streams of colored sand at once, into two tubes that stand side by side. 48 boards, a daily puzzle, no timer, playable offline.
+
+- What is Double Sand Pour? A logic puzzle for Android. You get a row of small packets. Each packet holds two halves of colored sand, and both halves pour at the same time, into two tubes that stand next to each other. Fill every tube exactly like its faded picture, and the sand turns into a small painting.
+- How is it different from sand sort and water sort games? In those games you pour from tube to tube until the colors are sorted. Here nothing is sorted. The packets come in a fixed order, every pour goes into two tubes at once, and each tube already shows what it wants. The question is only: which two tubes, and when?
+- Is it hard? It starts gently and gets hard. A pour can fit and still be wrong, because it takes the place that a later packet needs. The last chapter has boards with up to four colors and long rows of packets.
+- Is there a timer, or are there lives? No. You can think as long as you like, and undo is always free.
+- What does it cost, and are there ads? It is free and has ads. The first two hints come without an ad; after that a hint plays a short one. You can also watch one to skip a board after two tries. After some solved boards there is a full-screen ad. There is never one while you are solving, unless you ask for a hint or a skip.
+- Does it work offline? Yes. All 48 boards and the daily puzzles are inside the app.
+- Is there a daily puzzle? Yes, one new board a day, easy on Monday and very hard on Sunday. In the app it opens after board 8. You can also play it on this website.
+- Can people who mix up colors play it? Yes. Every color has its own shape as well: circle, diamond, triangle and cross.
+
+## Pages
+
+- https://pranaypr6.github.io/DoubleSandPour/ : what the game is, pictures, questions
+- https://pranaypr6.github.io/DoubleSandPour/play.html : 12 boards playable in any browser, free, no download (also in 16 other languages, for example /es/, /hi/, /ja/)
+- https://pranaypr6.github.io/DoubleSandPour/daily.html : today's puzzle, playable in any browser
+- https://pranaypr6.github.io/DoubleSandPour/how-to-solve-sand-pour-puzzles.html : seven tips for puzzles where one packet fills two tubes
+- https://pranaypr6.github.io/DoubleSandPour/privacy.html : privacy policy
