@@ -1,6 +1,6 @@
 # Double Sand Pour
 
-> Double Sand Pour is a free logic puzzle for Android with ads (coming soon to Google Play). Every packet pours two streams of colored sand at once, into two tubes that stand side by side. 48 boards, a daily puzzle, no timer, playable offline.
+> Double Sand Pour is a free logic puzzle for Android with ads. Every packet pours two streams of colored sand at once, into two tubes that stand side by side. 48 boards, a daily puzzle, no timer, playable offline.
 
 - What is Double Sand Pour? A logic puzzle for Android. You get a row of small packets. Each packet holds two halves of colored sand, and both halves pour at the same time, into two tubes that stand next to each other. Fill every tube exactly like its faded picture, and the sand turns into a small painting.
 - How is it different from sand sort and water sort games? In those games you pour from tube to tube until the colors are sorted. Here nothing is sorted. The packets come in a fixed order, every pour goes into two tubes at once, and each tube already shows what it wants. The question is only: which two tubes, and when?
@@ -13,6 +13,7 @@
 
 ## Pages
 
+- https://play.google.com/store/apps/details?id=com.doublesandpour.game : Double Sand Pour: Logic Puzzle on Google Play (Android)
 - https://pranaypr6.github.io/DoubleSandPour/ : what the game is, pictures, questions
 - https://pranaypr6.github.io/DoubleSandPour/play.html : 12 boards playable in any browser, free, no download (also in 16 other languages, for example /es/, /hi/, /ja/)
 - https://pranaypr6.github.io/DoubleSandPour/daily.html : today's puzzle, playable in any browser
